@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Testimonial - Computer Science Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 2em;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial {
+            font-size: 1.1em;
+            line-height: 1.6;
+            text-align: justify;
+            margin-bottom: 25px;
+        }
+
+        .author {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 20px;
+            color: #2c3e50;
+        }
+
+        .back-button {
+            display: block;
+            width: fit-content;
+            margin: 40px auto 0;
+            padding: 10px 20px;
+            background-color: #34495e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #2c3e50;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .testimonial {
+                font-size: 1em;
+            }
+
+            header {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <header>
+        Testimonial
+    </header>
+
+    <div class="container">
+        <div class="testimonial">
+            "Pursuing Computer Science Engineering has been an incredible journey filled with learning, problem-solving, and innovation. From mastering algorithms and data structures to developing full-stack applications, I’ve grown both technically and personally. Collaborative projects, real-world coding challenges, and constant curiosity have shaped me into a confident and resourceful software engineer ready to contribute meaningfully to the tech industry."
+        </div>
+        <div class="author">
+            — PAYAL PRADHAN
+        </div>
+
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+
+<script src="transition.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Portfolio - Payal Pradhan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Online Portfolio</h1>
+      <p>Just another My Blog site</p>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="skill.html">Skill</a></li>
+          <li><a href="testimonial.html">Testimonial</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-image">
+        <img src="payal.jpg" alt="Payal Pradhan">
+      </div>
+      <div class="hero-text">
+        <h2>PAYAL PRADHAN</h2>
+        <p>"I'm a passionate and versatile Software Developer currently pursuing my degree in Computer Science Engineering."</p>
+        <a class="btn" href="#">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <div class="about-text">
+        <h3>ABOUT ME</h3>
+        <p>I Am Developer blends learning with hands-on experience to guide the journey into software development.</p>
+        <p>As an aspiring Software Engineer currently pursuing a degree in Computer Science Engineering, I am actively building my skills in programming languages and development tools. I am learning to follow the Software Development Lifecycle (SDLC) to plan, design, build, test, and deploy software solutions—including websites, mobile apps, and desktop applications. Alongside developing new software, I am gaining experience in maintaining and improving existing codebases. My goal is to contribute to impactful projects while continuously growing as a developer in a dynamic tech environment.</p>
+        <a class="btn" href="Payal_Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Hero animation
+  gsap.from("header", {duration: 1, y: -50, opacity: 0, ease: "power3.out"});
+  gsap.from("header nav li", {duration: 0.8, y: -20, opacity: 0, stagger: 0.2, delay: 0.5});
+
+  // Scroll reveal animations
+  const revealElements = document.querySelectorAll("section, .container");
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        gsap.to(entry.target, {duration: 1, y: 0, opacity: 1, ease: "power2.out"});
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+    revealElements.forEach(el => {
+    gsap.set(el, {y: 50, opacity: 0});
+    observer.observe(el);
+  });
+});
+</script>
+<script src="transition.js"></script>
+</body>
+</html>

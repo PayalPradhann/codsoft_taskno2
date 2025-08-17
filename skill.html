@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Technical Skills</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #007acc;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .skill-section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-section h2 {
+            border-bottom: 2px solid #007acc;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            color: #007acc;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            padding: 8px 0;
+            font-size: 1.1em;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .back-button {
+            display: block;
+            width: fit-content;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background-color: #007acc;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1em;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #005e99;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                font-size: 1.5em;
+            }
+
+            .skill-list li {
+                font-size: 1em;
+            }
+        }
+    </style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <header>
+        My Technical & Soft Skills
+    </header>
+
+    <div class="container">
+        <div class="skill-section">
+            <h2>Programming Languages</h2>
+            <ul class="skill-list">
+                <li><span class="highlight">Java</span> (Strong)</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <h2>Backend Development</h2>
+            <ul class="skill-list">
+                <li>MongoDB</li>
+                <li>MySQL</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <h2>Data Structures & Algorithms</h2>
+            <ul class="skill-list">
+                <li>Arrays</li>
+                <li>Linked Lists</li>
+                <li>Trees</li>
+                <li>Graphs</li>
+                <li>HashMap</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <h2>Frontend Development</h2>
+            <ul class="skill-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <h2>Version Control & Collaboration</h2>
+            <ul class="skill-list">
+                <li>Git</li>
+                <li>GitHub</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <h2>Communication & Soft Skills</h2>
+            <ul class="skill-list">
+                <li>Teamwork</li>
+                <li>Problem-Solving</li>
+                <li>Fluent English</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+<script src="transition.js"></script>
+</body>
+</html>
